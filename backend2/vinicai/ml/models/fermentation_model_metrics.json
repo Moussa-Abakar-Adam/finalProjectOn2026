@@ -1,0 +1,27 @@
+{
+  "accuracy": 0.9874326750448833,
+  "f1_score": 0.9750889679715302,
+  "confusion_matrix": [
+    [
+      413,
+      2
+    ],
+    [
+      5,
+      137
+    ]
+  ],
+  "best_params": {
+    "class_weight": null,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "n_estimators": 50
+  },
+  "feature_importances": {
+    "temperature": 0.3628589144802447,
+    "humidity": 0.3540749307025849,
+    "sugar_content": 0.20068216907722483,
+    "hour": 0.014041371441797174,
+    "elapsed_hours": 0.06834261429814832
+  }
+}

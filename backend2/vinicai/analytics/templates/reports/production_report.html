@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Production Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        h1 { color: #2c3e50; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>Production Report: {{ period_start }} to {{ period_end }}</h1>
+    
+    <h2>Summary</h2>
+    <p>Total Harvests: {{ total_harvests }}</p>
+    <p>Total Yield: {{ total_yield }} kg</p>
+    <p>Average Quality: {{ avg_quality|floatformat:2 }}</p>
+    <p>Completed Batches: {{ completed_batches }}</p>
+    <p>Batches in Progress: {{ batches_in_progress }}</p>
+    
+    <h2>Harvest Details</h2>
+    <table>
+        <tr>
+            <th>Vineyard</th>
+            <th>Date</th>
+            <th>Yield (kg)</th>
+            <th>Quality</th>
+        </tr>
+        {% for harvest in harvests %}
+        <tr>
+            <td>{{ harvest.vineyard.name }}</td>
+            <td>{{ harvest.harvest_date }}</td>
+            <td>{{ harvest.yield_kg }}</td>
+            <td>{{ harvest.predicted_quality }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+    <h2>Fermentation Batches</h2>
+    <table>
+        <tr>
+            <th>Batch ID</th>
+            <th>Start Date</th>
+            <th>Status</th>
+        </tr>
+        {% for batch in batches %}
+        <tr>
+            <td>{{ batch.id }}</td>
+            <td>{{ batch.start_date }}</td>
+            <td>{{ batch.get_current_status_display }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

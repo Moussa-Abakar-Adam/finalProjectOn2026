@@ -1,0 +1,15 @@
+{
+  "r2_score": 1.0,
+  "mae": 0.0,
+  "best_params": {
+    "max_depth": null,
+    "min_samples_split": 2,
+    "n_estimators": 200
+  },
+  "feature_importances": {
+    "yield_kg": 0.0,
+    "brix": 0.0,
+    "ph": 0.0,
+    "temperature_avg": 1.0
+  }
+}

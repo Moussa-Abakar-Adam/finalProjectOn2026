@@ -1,0 +1,6 @@
+origin,destination,distance_km,estimated_duration_mins,traffic_condition,road_type,actual_duration_mins
+Distribution A,Retailer X,120,90,moderate,highway,95
+Distribution A,Retailer Y,85,65,light,highway,60
+Distribution B,Retailer X,200,120,heavy,urban,145
+Distribution B,Retailer Z,150,100,moderate,highway,105
+Distribution C,Retailer Y,180,110,light,rural,100

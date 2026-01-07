@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Financial Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        h1 { color: #2c3e50; }
+        .summary { margin-bottom: 20px; }
+        .summary-item { margin-bottom: 10px; }
+        .profit-positive { font-weight: bold; color: green; }
+        .profit-negative { font-weight: bold; color: red; }
+    </style>
+</head>
+<body>
+    <h1>Financial Report: {{ period_start }} to {{ period_end }}</h1>
+    
+    <div class="summary">
+        <div class="summary-item">Inventory Costs: ${{ inventory_costs|floatformat:2 }}</div>
+        <div class="summary-item">Sales Revenue: ${{ sales_revenue|floatformat:2 }}</div>
+        <div class="summary-item">Logistics Costs: ${{ logistics_costs|floatformat:2 }}</div>
+        <div class="summary-item {% if gross_profit > 0 %}profit-positive{% else %}profit-negative{% endif %}">
+            Gross Profit: ${{ gross_profit|floatformat:2 }}
+        </div>
+    </div>
+    
+    <h2>Financial Overview</h2>
+    <p>This report covers all financial activities between {{ period_start }} and {{ period_end }}.</p>
+    <p>The gross profit is calculated as: Sales Revenue - Inventory Costs - Logistics Costs.</p>
+</body>
+</html>

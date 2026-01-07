@@ -1,0 +1,6 @@
+regulation,check_type,parameter,min_value,max_value,required
+EU 2021/2117,LB,alcohol_content,8.5,15.0,True
+EU 2021/2117,LB,sulfites,<200,None,True
+USA 27CFR4,PR,production_date,None,None,True
+USA 27CFR4,LB,health_warning,None,None,True
+ISO 22000,ST,temperature,10,18,True

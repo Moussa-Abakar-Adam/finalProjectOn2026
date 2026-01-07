@@ -1,0 +1,10 @@
+product_id,sale_date,quantity,revenue,channel,region,promotion,season
+1,2023-01-15,50,1250.00,Online,Europe,0,winter
+1,2023-02-20,45,1125.00,Retail,Europe,0,winter
+1,2023-03-25,65,1625.00,Online,Europe,1,spring
+2,2023-01-10,30,675.00,Wholesale,USA,0,winter
+2,2023-02-15,40,900.00,Online,USA,1,winter
+2,2023-03-22,55,1237.50,Retail,USA,0,spring
+3,2023-01-05,20,400.00,Online,Asia,0,winter
+3,2023-02-18,35,700.00,Retail,Asia,1,winter
+3,2023-03-30,60,1200.00,Wholesale,Asia,0,spring
